@@ -2,23 +2,24 @@
 # This file is distributed under the GPLv3.
 msgid ""
 msgstr ""
-"Project-Id-Version: Gutenverse 4.2.3\n"
+"Project-Id-Version: Gutenverse 4.2.4\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/gutenverse\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-13T03:06:41+00:00\n"
+"POT-Creation-Date: 2026-12-01T05:28:23+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.9.0\n"
+"X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: gutenverse\n"
 
 #. Plugin Name of the plugin
+#: gutenverse.php
 #: lib/framework/includes/class-dashboard.php:898
 #: lib/framework/includes/class-dashboard.php:899
 #: lib/framework/includes/class-frontend-toolbar.php:122
-#: assets/js/dashboard.js:1
+#: assets/js/dashboard.js:2
 #: assets/js/wizard.js:2
 #: lib/framework/assets/js/components.js:2
 #: lib/framework/assets/js/dashboard.js:2
@@ -26,18 +27,22 @@ msgid "Gutenverse"
 msgstr ""
 
 #. Plugin URI of the plugin
+#: gutenverse.php
 msgid "https://gutenverse.com/?utm_source=wp-plugins&utm_campaign=plugin-uri&utm_medium=wp-dash"
 msgstr ""
 
 #. Description of the plugin
+#: gutenverse.php
 msgid "Collection of easy to use and customizable blocks for WordPress Block Editor. Build a great website using block provided with Gutenverse."
 msgstr ""
 
 #. Author of the plugin
+#: gutenverse.php
 msgid "Jegstudio"
 msgstr ""
 
 #. Author URI of the plugin
+#: gutenverse.php
 msgid "https://jegtheme.com/?utm_source=wp-plugins&utm_campaign=plugin-uri&utm_medium=wp-dash"
 msgstr ""
 
@@ -69,6 +74,7 @@ msgstr ""
 #. translators: %s: Item title
 #: includes/block/class-gallery.php:180
 #: includes/block/class-gallery.php:257
+#, php-format
 msgid "Link to %s"
 msgstr ""
 
@@ -77,10 +83,12 @@ msgid "Post Author"
 msgstr ""
 
 #: includes/block/class-post-block.php:175
+#, php-format
 msgid "View all posts in %s"
 msgstr ""
 
 #: includes/block/class-post-block.php:211
+#, php-format
 msgid "Author %s"
 msgstr ""
 
@@ -89,6 +97,7 @@ msgid " about "
 msgstr ""
 
 #: includes/block/class-post-block.php:347
+#, php-format
 msgid "%s comment"
 msgid_plural "%s comments"
 msgstr[0] ""
@@ -212,6 +221,7 @@ msgstr ""
 
 #. translators: 1: Time from now.
 #: lib/framework/helper.php:993
+#, php-format
 msgid "%s ago"
 msgstr ""
 
@@ -520,6 +530,7 @@ msgstr ""
 
 #. translators: %2$s site editor url.
 #: lib/framework/includes/class-import-template.php:42
+#, php-format
 msgid "%1$s %2$s"
 msgstr ""
 
@@ -5543,96 +5554,96 @@ msgstr ""
 msgid "this article"
 msgstr ""
 
-#: assets/js/dashboard.js:1
+#: assets/js/dashboard.js:2
 msgid "Version 4.0.0"
 msgstr ""
 
-#: assets/js/dashboard.js:1
+#: assets/js/dashboard.js:2
 msgid "Faster Frontend Experience"
 msgstr ""
 
-#: assets/js/dashboard.js:1
+#: assets/js/dashboard.js:2
 msgid "Gutenverse 4.0.0 improves asset loading, frontend cache handling, and mobile background behavior to help pages load more efficiently."
 msgstr ""
 
-#: assets/js/dashboard.js:1
+#: assets/js/dashboard.js:2
 msgid "Better Icon Loading"
 msgstr ""
 
-#: assets/js/dashboard.js:1
+#: assets/js/dashboard.js:2
 msgid "Icon can now be converted to optimized SVG output, reducing dependency on frontend icon font loading."
 msgstr ""
 
-#: assets/js/dashboard.js:1
+#: assets/js/dashboard.js:2
 msgid "Enjoy Using Gutenverse?"
 msgstr ""
 
-#: assets/js/dashboard.js:1
+#: assets/js/dashboard.js:2
 msgid "Hi! It’s been a while since you used Gutenverse, if Gutenverse has helped your site, we’d love it if you left us a rating — Thanks a lot!"
 msgstr ""
 
-#: assets/js/dashboard.js:1
+#: assets/js/dashboard.js:2
 msgid "Yes, You deserve ★★★★★"
 msgstr ""
 
-#: assets/js/dashboard.js:1
+#: assets/js/dashboard.js:2
 msgid "New Gutenverse Setup!"
 msgstr ""
 
-#: assets/js/dashboard.js:1
+#: assets/js/dashboard.js:2
 msgid "We've made some changes on v2.0.0:"
 msgstr ""
 
-#: assets/js/dashboard.js:1
+#: assets/js/dashboard.js:2
 msgid "We've separated the "
 msgstr ""
 
-#: assets/js/dashboard.js:1
+#: assets/js/dashboard.js:2
 msgid "Gutenverse Form"
 msgstr ""
 
-#: assets/js/dashboard.js:1
+#: assets/js/dashboard.js:2
 msgid "from our main plugin to speed up Gutenverse and offer more flexibility. If you were using form before, please install & activate the form plugin."
 msgstr ""
 
-#: assets/js/dashboard.js:1
+#: assets/js/dashboard.js:2
 msgid "Fonticons are now loaded locally. You can find this option and download the font in the Gutenverse Settings menu."
 msgstr ""
 
-#: assets/js/dashboard.js:1
+#: assets/js/dashboard.js:2
 msgid "Setup Now!"
 msgstr ""
 
-#: assets/js/dashboard.js:1
+#: assets/js/dashboard.js:2
 #: lib/framework/assets/js/notifications.js:2
 msgid "Gutenverse Upgrade Notice!"
 msgstr ""
 
-#: assets/js/dashboard.js:1
+#: assets/js/dashboard.js:2
 msgid "Go to theme page"
 msgstr ""
 
-#: assets/js/dashboard.js:1
+#: assets/js/dashboard.js:2
 msgid "Install & Activate Gutenverse Form!"
 msgstr ""
 
-#: assets/js/dashboard.js:1
+#: assets/js/dashboard.js:2
 msgid "Done!"
 msgstr ""
 
-#: assets/js/dashboard.js:1
+#: assets/js/dashboard.js:2
 msgid "Gutenverse Form Plugin Not Installed!"
 msgstr ""
 
-#: assets/js/dashboard.js:1
+#: assets/js/dashboard.js:2
 msgid "To use all the features and capabilities of Gutenverse Form, you need to "
 msgstr ""
 
-#: assets/js/dashboard.js:1
+#: assets/js/dashboard.js:2
 msgid "install and activate "
 msgstr ""
 
-#: assets/js/dashboard.js:1
+#: assets/js/dashboard.js:2
 msgid "the Gutenverse Form plugin to access all functionalities and enhance your experience."
 msgstr ""
 
@@ -6182,6 +6193,7 @@ msgid "Copy Style"
 msgstr ""
 
 #: lib/framework/assets/js/components.js:2
+#, js-format
 msgid "%s \"%s\" Style Copied"
 msgstr ""
 
@@ -6912,6 +6924,7 @@ msgstr ""
 #: lib/framework/assets/js/core.js:2
 #: lib/framework/assets/js/dashboard.js:2
 #: lib/framework/assets/js/notifications.js:2
+#, js-format
 msgid "Billed annually. Pay %s/year today"
 msgstr ""
 
@@ -6919,6 +6932,7 @@ msgstr ""
 #: lib/framework/assets/js/core.js:2
 #: lib/framework/assets/js/dashboard.js:2
 #: lib/framework/assets/js/notifications.js:2
+#, js-format
 msgid "Renew at regular rate %s/year"
 msgstr ""
 
@@ -6933,6 +6947,7 @@ msgstr ""
 #: lib/framework/assets/js/core.js:2
 #: lib/framework/assets/js/dashboard.js:2
 #: lib/framework/assets/js/notifications.js:2
+#, js-format
 msgid "Sale %s%%"
 msgstr ""
 
@@ -6997,6 +7012,20 @@ msgstr ""
 #: lib/framework/assets/js/dashboard.js:2
 #: lib/framework/assets/js/notifications.js:2
 msgid "/mo"
+msgstr ""
+
+#: lib/framework/assets/js/components.js:2
+#: lib/framework/assets/js/core.js:2
+#: lib/framework/assets/js/dashboard.js:2
+#: lib/framework/assets/js/notifications.js:2
+msgid "Unable to open checkout. Please try again."
+msgstr ""
+
+#: lib/framework/assets/js/components.js:2
+#: lib/framework/assets/js/core.js:2
+#: lib/framework/assets/js/dashboard.js:2
+#: lib/framework/assets/js/notifications.js:2
+msgid "Checkout is currently unavailable. Please try again later."
 msgstr ""
 
 #: lib/framework/assets/js/components.js:2
@@ -7208,6 +7237,7 @@ msgstr ""
 #: lib/framework/assets/js/core.js:2
 #: lib/framework/assets/js/dashboard.js:2
 #: lib/framework/assets/js/notifications.js:2
+#, js-format
 msgid "Installed version %s"
 msgstr ""
 
@@ -7215,6 +7245,7 @@ msgstr ""
 #: lib/framework/assets/js/core.js:2
 #: lib/framework/assets/js/dashboard.js:2
 #: lib/framework/assets/js/notifications.js:2
+#, js-format
 msgid "Required version %s or later"
 msgstr ""
 
@@ -7341,6 +7372,7 @@ msgstr ""
 #: lib/framework/assets/js/core.js:2
 #: lib/framework/assets/js/dashboard.js:2
 #: lib/framework/assets/js/notifications.js:2
+#, js-format
 msgid "Back to %s"
 msgstr ""
 
@@ -7743,6 +7775,7 @@ msgid "Need to run a specific script? You can do your own custom JS for each pag
 msgstr ""
 
 #: lib/framework/assets/js/components.js:2
+#, js-format
 msgid "%s Block%s Recovered"
 msgstr ""
 
@@ -9653,10 +9686,12 @@ msgid "Copy System Status"
 msgstr ""
 
 #: lib/framework/assets/js/dashboard.js:2
+#, js-format
 msgid "%s"
 msgstr ""
 
 #: lib/framework/assets/js/dashboard.js:2
+#, js-format
 msgid "Version %s"
 msgstr ""
 
@@ -9733,6 +9768,7 @@ msgid "Currently Active"
 msgstr ""
 
 #: lib/framework/assets/js/dashboard.js:2
+#, js-format
 msgid "%s - Plugin Requirement"
 msgstr ""
 
@@ -9773,6 +9809,7 @@ msgid "Settings Saved Failed!"
 msgstr ""
 
 #: lib/framework/assets/js/dashboard.js:2
+#, js-format
 msgid "Some of your plugin need more advance version of <strong>%s</strong>. Please update your <strong>%s</strong> Plugin."
 msgstr ""
 
@@ -10012,7 +10049,6 @@ msgid "Display a navigation breadcrumb for easier site navigation."
 msgstr ""
 
 #: block/breadcrumb/block.json
-#: block/dynamic-field/block.json
 msgctxt "block keyword"
 msgid "text"
 msgstr ""
@@ -10185,71 +10221,6 @@ msgstr ""
 #: block/divider/block.json
 msgctxt "block keyword"
 msgid "separator"
-msgstr ""
-
-#: block/dynamic-field/block.json
-msgctxt "block title"
-msgid "Dynamic Field"
-msgstr ""
-
-#: block/dynamic-field/block.json
-msgctxt "block description"
-msgid "Display single field for ACF, SCF or other custom field plugins."
-msgstr ""
-
-#: block/dynamic-field/block.json
-msgctxt "block keyword"
-msgid "acf"
-msgstr ""
-
-#: block/dynamic-field/block.json
-msgctxt "block keyword"
-msgid "custom field"
-msgstr ""
-
-#: block/dynamic-field/block.json
-msgctxt "block keyword"
-msgid "metadata"
-msgstr ""
-
-#: block/dynamic-pagination-next/block.json
-msgctxt "block title"
-msgid "Next Page"
-msgstr ""
-
-#: block/dynamic-pagination-next/block.json
-msgctxt "block description"
-msgid "Displays the next posts page link."
-msgstr ""
-
-#: block/dynamic-pagination-numbers/block.json
-msgctxt "block title"
-msgid "Page Numbers"
-msgstr ""
-
-#: block/dynamic-pagination-numbers/block.json
-msgctxt "block description"
-msgid "Displays a list of page numbers for pagination."
-msgstr ""
-
-#: block/dynamic-pagination-previous/block.json
-msgctxt "block title"
-msgid "Previous Page"
-msgstr ""
-
-#: block/dynamic-pagination-previous/block.json
-msgctxt "block description"
-msgid "Displays the previous posts page link."
-msgstr ""
-
-#: block/dynamic-pagination/block.json
-msgctxt "block title"
-msgid "Dynamic Pagination"
-msgstr ""
-
-#: block/dynamic-pagination/block.json
-msgctxt "block description"
-msgid "Displays a paginated navigation to next/previous set of posts, when applicable."
 msgstr ""
 
 #: block/feature-list/block.json
@@ -10608,7 +10579,6 @@ msgstr ""
 #: block/post-list/block.json
 #: block/post-terms/block.json
 #: block/post-title/block.json
-#: block/query-loop/block.json
 msgctxt "block keyword"
 msgid "post"
 msgstr ""
@@ -10713,16 +10683,6 @@ msgctxt "block description"
 msgid "Show a list of posts of your choice."
 msgstr ""
 
-#: block/post-template/block.json
-msgctxt "block title"
-msgid "Post Template"
-msgstr ""
-
-#: block/post-template/block.json
-msgctxt "block description"
-msgid "Contains the block elements used to render a post, like the title, date, featured image, content or excerpt, and more."
-msgstr ""
-
 #: block/post-terms/block.json
 msgctxt "block title"
 msgid "Post Terms"
@@ -10776,26 +10736,6 @@ msgstr ""
 #: block/progress-bar/block.json
 msgctxt "block keyword"
 msgid "loading"
-msgstr ""
-
-#: block/query-loop/block.json
-msgctxt "block title"
-msgid "Query Loop"
-msgstr ""
-
-#: block/query-loop/block.json
-msgctxt "block description"
-msgid "An advanced block that allows you to display posts from a specific query."
-msgstr ""
-
-#: block/query-loop/block.json
-msgctxt "block keyword"
-msgid "query"
-msgstr ""
-
-#: block/query-loop/block.json
-msgctxt "block keyword"
-msgid "loop"
 msgstr ""
 
 #: block/search-result-title/block.json

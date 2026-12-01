@@ -1,1 +1,1 @@
-<?php return array('dependencies' => array('gutenverse-dep-animejs-script'), 'version' => '26ad76c6845f95776ae7');
+<?php return array('dependencies' => array('gutenverse-dep-animejs-script'), 'version' => '6d8079c41a2a522b91cd');
