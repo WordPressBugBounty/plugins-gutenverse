@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv3.
 msgid ""
 msgstr ""
-"Project-Id-Version: Gutenverse 4.2.6\n"
+"Project-Id-Version: Gutenverse 4.2.7\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/gutenverse\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-14T03:59:52+00:00\n"
+"POT-Creation-Date: 2026-12-22T01:19:29+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: gutenverse\n"
@@ -92,22 +92,22 @@ msgstr ""
 msgid "Author %s"
 msgstr ""
 
-#: includes/block/class-post-block.php:293
+#: includes/block/class-post-block.php:298
 msgid " about "
 msgstr ""
 
-#: includes/block/class-post-block.php:347
+#: includes/block/class-post-block.php:352
 #, php-format
 msgid "%s comment"
 msgid_plural "%s comments"
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/block/class-post-block.php:349
+#: includes/block/class-post-block.php:354
 msgid "Leave a comment"
 msgstr ""
 
-#: includes/block/class-post-block.php:405
+#: includes/block/class-post-block.php:410
 msgid "edit post"
 msgstr ""
 
